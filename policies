@@ -1,0 +1,97 @@
+MAPLEWOOD FAMILY CLINIC
+ACCESS CONTROL POLICY
+
+Policy ID: MFC-POL-001
+Effective Date: 2026-06-25
+Approved By: Practice Manager
+Review Cycle: Annual (next review by 2027-06-25)
+
+1. PURPOSE
+Maplewood Family Clinic relies on electronic health records, billing systems,
+and email to serve our patients safely. This policy ensures that only authorized
+individuals can access our systems and data, and that access is limited to what
+is needed for each role. It protects patient privacy, meets HIPAA requirements,
+and guards against accidental or deliberate misuse of information.
+
+2. SCOPE
+This policy applies to:
+  - All employees, contractors, and volunteers at Maplewood Family Clinic.
+  - All systems and applications storing or transmitting patient data,
+    including ClinicEHR, MedBill Pro, Microsoft 365, and workstations.
+  - Physical spaces where information systems are accessed, including front-desk
+    areas, exam rooms, and the server closet.
+
+3. POLICY STATEMENTS
+3.1 User Accounts
+    a. Each person who accesses clinic systems must have a unique user ID and
+       password. Sharing of user accounts is strictly prohibited.
+    b. Accounts will be created only after the Practice Manager grants written
+       approval, and will be configured with the minimum access rights needed
+       for the person’s job duties (principle of least privilege).
+    c. Accounts for terminated employees or contractors must be disabled
+       immediately upon their last working day (within 4 hours). A monthly
+       review of active accounts will be performed by the Practice Manager.
+
+3.2 Password Requirements
+    a. Passwords must be at least 12 characters long and include letters,
+       numbers, and symbols.
+    b. Passwords must be changed every 90 days, and cannot be reused for
+       at least 6 cycles.
+    c. Workstations must be locked (Windows Key + L) when not actively in use.
+       Screensavers with password protection will activate after 5 minutes of
+       inactivity.
+
+3.3 Remote Access
+    a. Remote access to the clinic network or any system containing PHI is
+       permitted only through the clinic’s approved Virtual Private Network
+       (VPN), which requires multi-factor authentication (MFA).
+    b. Third-party IT support contractors may only access systems during
+       approved maintenance windows, with the Practice Manager present
+       (physically or via screen-sharing), and must use unique, clinic-issued
+       credentials—never shared accounts.
+
+3.4 Data and Email Restrictions
+    a. Emailing of protected health information (PHI) to external recipients
+       is prohibited unless encrypted and approved by the Practice Manager.
+       Clinic email systems will automatically scan outgoing attachments for
+       sensitive data patterns and block or quarantine suspected breaches.
+    b. Patient data may not be copied onto USB drives, personal cloud storage
+       accounts, or personal devices unless explicitly authorized in writing
+       and encrypted.
+
+3.5 Physical Access
+    a. The server closet must remain locked at all times. Keys are held only by
+       the Practice Manager and the external IT contractor.
+    b. Workstations in exam rooms and at the front desk must be positioned so
+       that screens are not visible to patients or visitors. A clean-desk
+       practice is mandatory: all paper forms containing PHI must be placed in
+       the locked shredding bin or locked file drawer when not in use.
+
+3.6 Separation of Duties
+    a. No single individual may both approve access and configure accounts.
+       The Practice Manager approves access; the IT contractor implements it.
+    b. Deletion of the billing database or EHR data requires two-factor
+       confirmation—a written request approved by the Practice Manager and
+       technical execution by the IT contractor, performed together on a
+       recorded remote session.
+
+4. ROLES AND RESPONSIBILITIES
+  - Practice Manager: Approves all account changes, reviews user access
+    monthly, and enforces this policy. Grants exceptions only with documented
+    risk analysis.
+  - All Staff: Comply with all policy requirements; report any suspected
+    violation or unusual system behavior to the Practice Manager immediately.
+  - IT Contractor: Implements technical controls (account creation, MFA, VPN,
+    DLP), conducts quarterly access reviews with the Practice Manager, and
+    maintains an up-to-date list of active accounts.
+
+5. COMPLIANCE & ENFORCEMENT
+Violation of this policy may result in disciplinary action, up to and including
+termination of employment and legal action. Any incident of non-compliance will
+be documented and reviewed. Repeated non-compliance may indicate a need for
+additional training or policy revision.
+
+6. REVISION HISTORY
+| Version | Date       | Author            | Changes Made            |
+|---------|------------|-------------------|-------------------------|
+| 1.0     | 2026-06-25 | Practice Manager  | Initial policy creation |
